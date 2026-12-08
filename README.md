@@ -2,7 +2,7 @@
 
 # Aung Thu Hein
 
-### Software Engineer · Product Systems · Myanmar Language Technology
+### AI/Software Engineer
 
 I build maintainable full-stack products and practical AI tools,<br />
 with a particular focus on making technology work better for Myanmar language users.
